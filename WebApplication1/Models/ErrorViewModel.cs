@@ -1,8 +1,6 @@
 namespace WebApplication1.Models;
 
-public class ErrorViewModel
+public class HelloWorldModel
 {
-    public string? RequestId { get; set; }
-
-    public bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
+    public string? text { get; set; } = "Hello World";
 }
