@@ -18,4 +18,12 @@ public class HomeController : Controller
         var HelloWorldModel = new HelloWorldModel();
         return View(HelloWorldModel);
     }
+
+    [HttpPost]
+    public IActionResult GuessingGame(string max_guess)
+    {
+        var GuessingGameModel = new GuessingGameModel(max_guess);
+        return View(GuessingGameModel);
+        
+    }
 }
