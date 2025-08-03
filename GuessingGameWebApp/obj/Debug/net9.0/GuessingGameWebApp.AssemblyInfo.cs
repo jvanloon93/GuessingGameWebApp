@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GuessingGameWebApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aa245463f08f04b9e9119c57047ef43da78e5050")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4ebdc6ef409620798265884d4c3ca91f6fa079b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("GuessingGameWebApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GuessingGameWebApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

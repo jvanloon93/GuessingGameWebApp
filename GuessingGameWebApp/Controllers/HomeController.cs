@@ -5,7 +5,7 @@ using WebApplication1.Models;
 namespace WebApplication1.Controllers;
  
 
-public class HomeController : Controller //the controller name is hacked off?
+public class HomeController : Controller //the controller name is hacked off
 {
     private static GuessingGame _game;
         public IActionResult Index()
